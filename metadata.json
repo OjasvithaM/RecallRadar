@@ -1,0 +1,8 @@
+{
+  "name": "RecallRadar AI",
+  "description": "AI-powered product recall detection, identity reconstruction, traceability, and risk intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
